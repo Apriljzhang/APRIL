@@ -16,7 +16,7 @@ Illustrative wording, not a research finding: "The spectre of job displacement f
 
 ### vis-à-vis
 
-April's preference: use more. Confirmed 20261107; supplied as "vis-A-vis", normalised here to "vis-à-vis".
+April's preference: use more. Confirmed 20261107; supplied as "vis-A-vis", normalised here to "vis-à-vis". Reaffirmed 20261127 with the preferred form "vis-à-vis".
 
 Usage guidance: expresses a relation or comparison, as in *in relation to* or *compared with*. Use when positioning one concept, group or role in relation to another. Make the intended relationship clear in context; the expression alone does not specify its direction or establish a difference. Use ordinary roman type by default unless the journal requires otherwise.
 
