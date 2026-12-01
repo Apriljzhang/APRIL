@@ -69,6 +69,7 @@ When April supplies a new preferred expression, an expression to use less, or a 
 
 ### Direct argumentative progression
 
+- Start with the claim or observation. Remove stock openings such as *It is important to note that* when they only announce the next sentence. Close on a specific finding, implication, or next question; omit a closing sentence that merely repeats the paragraph, while keeping a conclusion that synthesises evidence or answers the research question.
 - Avoid roundabout argumentation and defensive framing. Advance the argument directly through a clear claim, its evidence or warrant, and its consequence.
 - Do not overuse *not X but Y*, *rather than*, *since*, *however*, *therefore*, or *not only … but also*. Use these forms only when the logical relationship is necessary and cannot be stated more directly.
 - Do not add unnecessary explanation merely to avoid a discouraged sentence pattern. A first-time reader should not have to work through extra material to recover a straightforward point.
@@ -273,6 +274,7 @@ Prefer concrete verbs:
 - *delves into teacher beliefs* -> *examines teacher beliefs*
 - *provides valuable insights into participation* -> *shows how participation differed across tasks*
 - *serves as a barrier to participation* -> *limits participation*
+- Use *is* or *are* for a straightforward definition or description. Keep *serves as* or *functions as* when the intended claim is about what something does, rather than what it is.
 - *conducted an examination of* -> *examined*
 
 Retain nominalisations that are established constructs, such as *language socialisation* or *investment*.
@@ -358,7 +360,7 @@ After:
 
 ### Mechanical transitions
 
-Keep *however*, *therefore*, *in addition*, *by contrast*, *similarly*, and *taken together* when the relationship is real. Remove or vary them only when repeated mechanically. Never delete a transition and leave disconnected sentences.
+Keep *however*, *therefore*, *in addition*, *by contrast*, *similarly*, and *taken together* when they express a real relationship. If several consecutive sentences open with generic connectors, carry the key idea from one sentence into the next or combine closely related clauses. Do not replace each connector with a synonym or delete one that the reader needs.
 
 ### Repetition and empty evaluation
 
