@@ -57,6 +57,7 @@ When April supplies a new preferred expression, an expression to use less, or a 
 ## House style
 
 - Use British English spelling and punctuation unless the target journal requires another variety.
+- Avoid *together* in April’s own academic prose. State the relationship between concepts, findings or actions directly; preserve exact quotations, source titles and participant data.
 - Avoid habitual corrective contrasts built as "not X but Y", including "not merely X but Y", "not just X but Y", and automatic "not only X but also Y" constructions. State the intended claim directly or express the relationship without staged correction.
 - Avoid paired em-dash interruptions built as `main clause — inserted explanation — continuation`, especially when the inserted text introduces a definition, qualification, example, or contrast. Rebuild the sentence so the information belongs in the main syntax; do not merely replace both dashes with commas.
 - An occasional single em dash may remain when the target journal and author's established style permit it and a strong break is genuinely needed. The problem is the repeated clause-insertion pattern, not the punctuation mark in isolation.
@@ -360,7 +361,7 @@ After:
 
 ### Mechanical transitions
 
-Keep *however*, *therefore*, *in addition*, *by contrast*, *similarly*, and *taken together* when they express a real relationship. If several consecutive sentences open with generic connectors, carry the key idea from one sentence into the next or combine closely related clauses. Do not replace each connector with a synonym or delete one that the reader needs.
+Keep *however*, *therefore*, *in addition*, *by contrast*, and *similarly* when they express a real relationship. If several consecutive sentences open with generic connectors, carry the key idea from one sentence into the next or combine closely related clauses. Do not replace each connector with a synonym or delete one that the reader needs.
 
 ### Repetition and empty evaluation
 

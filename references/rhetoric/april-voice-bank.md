@@ -66,6 +66,14 @@ Usage guidance: expresses a change in direction, emphasis or position, often a d
 
 Illustrative wording, not a research finding: "The discussion veered towards procedural concerns."
 
+## Expressions to avoid
+
+### together
+
+April’s preference: do not use *together* in her own academic prose. Confirmed 20261208 in a comment on the LAQ proposal.
+
+Usage guidance: name the precise relationship between the ideas, findings or actions. Avoid using *together* as a sentence-opening transition or as an uninformative link between frameworks. Preserve the word when it occurs in an exact quotation, source title or participant data. Do not substitute another stock transition automatically.
+
 ## Expressions to use less
 
 ### rather than
