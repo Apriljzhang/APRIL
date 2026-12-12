@@ -74,6 +74,20 @@ April’s preference: do not use *together* in her own academic prose. Confirmed
 
 Usage guidance: name the precise relationship between the ideas, findings or actions. Avoid using *together* as a sentence-opening transition or as an uninformative link between frameworks. Preserve the word when it occurs in an exact quotation, source title or participant data. Do not substitute another stock transition automatically.
 
+### episodes
+
+April’s preference, confirmed 20261213. Avoid *episodes* in her own academic prose.
+
+Name the event or unit of analysis as precisely as the evidence allows. For example, use *feedback exchanges* when each unit comprises an exchange of feedback. Preserve the study’s definition of the unit and how it was counted.
+
+### accounts
+
+April’s preference, confirmed 20261213. Avoid *accounts* in her own academic prose.
+
+State who described what. For example, *teachers described how they revised the task* makes the source of the information clear. Keep reported actions distinct from observed behaviour. When comparing explanations, name the competing explanations directly.
+
+For both entries, preserve exact quotations, source titles, participant data and required technical labels. Avoid automatic substitutions.
+
 ## Expressions to use less
 
 ### rather than

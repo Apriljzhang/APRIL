@@ -58,6 +58,7 @@ When April supplies a new preferred expression, an expression to use less, or a 
 
 - Use British English spelling and punctuation unless the target journal requires another variety.
 - Avoid *together* in April’s own academic prose. State the relationship between concepts, findings or actions directly; preserve exact quotations, source titles and participant data.
+- Avoid *episodes* and *accounts* in April’s own academic prose. Name the specific event or exchange, or state who described or explained what. Preserve exact quotations, source titles, participant data and required technical labels.
 - Avoid habitual corrective contrasts built as "not X but Y", including "not merely X but Y", "not just X but Y", and automatic "not only X but also Y" constructions. State the intended claim directly or express the relationship without staged correction.
 - Avoid paired em-dash interruptions built as `main clause — inserted explanation — continuation`, especially when the inserted text introduces a definition, qualification, example, or contrast. Rebuild the sentence so the information belongs in the main syntax; do not merely replace both dashes with commas.
 - An occasional single em dash may remain when the target journal and author's established style permit it and a strong break is genuinely needed. The problem is the repeated clause-insertion pattern, not the punctuation mark in isolation.
@@ -160,7 +161,7 @@ For general social-science manuscripts:
 - Distinguish individuals, participants, households, organisations, institutions, communities, and populations as units of analysis.
 - Keep structure, agency, identity, discourse, practice, power, culture, and context conceptually distinct when the argument does.
 - Avoid psychological, cultural, biological, or technological determinism unless evidence and theory justify it.
-- Do not turn statistical regularities into universal accounts of human behaviour.
+- Do not present statistical regularities as universal explanations of human behaviour.
 - Preserve reflexivity, positionality, historical context, and power relations when methodologically relevant.
 
 ## Bias-free and REC wording
@@ -352,7 +353,7 @@ Match verbs to design:
 
 - randomised or strongly identified effect: *increased*, *reduced*, or *led to*, when justified
 - observational association: *was associated with* or *corresponded with*
-- qualitative interpretation: *participants described*, *the analysis suggests*, or *accounts constructed*
+- qualitative interpretation: *participants described*, *the analysis suggests*, or *participants framed … as …*
 - recommendation: *may inform* or *suggests a need to consider*, not automatically *teachers should* or *policymakers must*
 
 Before:
@@ -408,7 +409,7 @@ For contested claims, test claim, data, warrant, backing, qualifier, and rebutta
 
 11. Confirm that no fact, number, citation, quotation, construct, or analytic conclusion changed unintentionally.
 12. Search for paired em-dash clause insertions. Rebuild the sentence rather than swapping punctuation marks; review any remaining single em dash against the journal and author's established style.
-13. Check terminology for learners, teachers, languages, settings, social groups, and units of analysis.
+13. Check terminology for learners, teachers, languages, settings, social groups, and units of analysis. Review *episodes* and *accounts* against the [expressions to avoid](../references/rhetoric/april-voice-bank.md#expressions-to-avoid).
 14. Check that each substantive paragraph opens with a supported claim-oriented topic sentence and that its explanation, evidence, examples and any critical comment develop that claim. Check each paragraph for variation in sentence length and syntax, including the use of simple, compound and complex sentences. Check each section separately for variation in paragraph length and for a clear progression of claims. Apply the [sentence rhythm guidance](#sentence-rhythm) and revisit any uniform passages.
 15. Audit caveat placement and function: each qualifier must name what is limited and why; generic study-level caveats should not recur across paragraphs. Apply the function-based disclaimer check above: remove purely self-protective wording, retain qualifications and concrete risks that affect interpretation or conclusion strength, and flag uncertain cases for author review instead of deleting them.
 16. When an exemplar was used, confirm that the revision borrowed only abstract rhetorical moves, not distinctive wording, claims, citations, or sentence-level imitation.
