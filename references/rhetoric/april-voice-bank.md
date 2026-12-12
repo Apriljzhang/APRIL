@@ -103,6 +103,12 @@ Name the intended meaning precisely: *scope*, *limits*, *conditions*, *distincti
 
 ## Preferred sentence patterns
 
+### Sentence and paragraph rhythm
+
+April’s preference, confirmed 20261213. Open each substantive paragraph with one central claim. Develop that claim through relevant explanation, evidence, examples, evaluation or qualification. Vary sentence lengths within each paragraph, mixing simple, compound and complex sentences, and vary paragraph lengths across each section.
+
+Editorial guidance. Follow the [language skill’s rhythm check](../../april-08-language/SKILL.md#sentence-rhythm). The argument determines which forms of support and sentence structures a paragraph needs.
+
 ### Conceptual confusion located in its evidential context
 
 April explicitly selected this pattern on 20261107. User-supplied exemplar; source not identified:

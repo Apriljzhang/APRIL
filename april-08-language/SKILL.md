@@ -118,9 +118,11 @@ Keep critical comments specific and proportionate. They are optional unless need
 
 ### Sentence rhythm
 
-Vary sentence length and structure when the argument benefits. Avoid a paragraph in which every sentence has the same length and subject-verb opening, but do not chase numerical rhythm targets or AI-detector scores.
+**Within each substantive paragraph**, vary sentence length, openings and clause structure. Mix simple, compound and complex sentences according to the relationship between ideas. A short independent sentence can bring a claim or inference into focus. Coordinate clauses when two observations carry comparable weight, and subordinate a condition, explanation or qualification when it depends on the main point. Read adjacent sentences for repeated subjects, clause patterns and cadence. Preserve meaningful parallelism and exact research wording.
 
-Use medium-length explanations alongside occasional short sentences that state a finding or inference directly, and longer sentences when the relationship requires them. Useful revisions include combining related short sentences, splitting an overloaded sentence, moving a contextual phrase, or changing a repeated opening. Preserve cohesion and disciplinary clarity; do not turn sentence-length averages from an exemplar into writing targets.
+**Across each section**, vary paragraph length with the work needed to support each central claim. Read the topic sentences in sequence to check the argument. Then identify how each supporting sentence explains, substantiates, illustrates, evaluates or qualifies that paragraph’s claim. Give a new claim its own paragraph, combine material that develops the same point and remove redundant restatements. A concise distinction may need only a few sentences. A synthesis of several studies may need sustained explanation.
+
+Check both levels even when overall averages look varied. Inspect runs of similar lengths or identical sentence patterns and revise where the prose becomes mechanical. Use counts only to locate passages for review. Avoid fixed length bands, a prescribed sequence of sentence types, padding, fragments and arbitrary paragraph breaks. Preserve evidence, citations, qualifications, quotations and technical precision throughout.
 
 ### Information density and clarity
 
@@ -407,7 +409,7 @@ For contested claims, test claim, data, warrant, backing, qualifier, and rebutta
 11. Confirm that no fact, number, citation, quotation, construct, or analytic conclusion changed unintentionally.
 12. Search for paired em-dash clause insertions. Rebuild the sentence rather than swapping punctuation marks; review any remaining single em dash against the journal and author's established style.
 13. Check terminology for learners, teachers, languages, settings, social groups, and units of analysis.
-14. Check that each substantive paragraph opens with a supported claim-oriented topic sentence and that its explanation, evidence, examples and any critical comment develop that claim. Check variation in paragraph length without imposing quotas or fragmenting connected reasoning.
+14. Check that each substantive paragraph opens with a supported claim-oriented topic sentence and that its explanation, evidence, examples and any critical comment develop that claim. Check each paragraph for variation in sentence length and syntax, including the use of simple, compound and complex sentences. Check each section separately for variation in paragraph length and for a clear progression of claims. Apply the [sentence rhythm guidance](#sentence-rhythm) and revisit any uniform passages.
 15. Audit caveat placement and function: each qualifier must name what is limited and why; generic study-level caveats should not recur across paragraphs. Apply the function-based disclaimer check above: remove purely self-protective wording, retain qualifications and concrete risks that affect interpretation or conclusion strength, and flag uncertain cases for author review instead of deleting them.
 16. When an exemplar was used, confirm that the revision borrowed only abstract rhetorical moves, not distinctive wording, claims, citations, or sentence-level imitation.
 17. Read the revision aloud for stiffness, repetition, abrupt transitions, and unnatural cadence.
