@@ -79,6 +79,7 @@ Use this routing logic, then read the named card:
 | Latent constructs or measurement model | `sem-cfa.md` | Indicator type, identification, estimator, missingness, measurement invariance |
 | Latent subgroups | `latent-class-lca.md` or `latent-profile-lpa.md` | Indicator type, enumeration, local independence, uncertainty; keep LCA/LPA separate |
 | Set-theoretic sufficiency/necessity | `fsqca.md` | Calibration theory, truth-table thresholds, limited diversity |
+| Connections among codes in discourse or written responses | `epistemic-network-analysis.md` | Define the network unit, conversation, window, parent codes, accumulation, normalisation and interpretation |
 | Conditional relations among variables as the research object | `network-analysis.md` | Node type/boundary, network estimand, accuracy/stability; add bridge or NCT only when the RQ requires it |
 
 Do not select a model from bivariate significance, stepwise routines, fit indices alone, or the estimator that yields the preferred conclusion. If the needed method has no Stage 04 card, identify the gap and do not force a substitute.
@@ -166,7 +167,7 @@ Do not treat nonsignificance as proof of no effect, a wide interval as equivalen
 
 ## 9. Draft Results and Discussion-ready prose
 
-Write Results in the order of the hypotheses, not the order in which models were tried. Use this paragraph logic: analysis and estimand → estimate and uncertainty → diagnostic/robustness evidence → hypothesis status → table/figure callout. Match every number to the final table or figure and avoid citations unless they justify a method.
+Order Results by questions, aims or hypotheses. Explain the observed pattern, relevant estimates and uncertainty, diagnostics that affect interpretation and the answer supported. Refer to the relevant table or figure and verify every number against its source. Reserve empirical comparisons with other studies for Discussion.
 
 When a research-story presentation is requested, also read `../../references/rhetoric/empirical-storytelling.md`. For each RQ, describe the direction, magnitude, shape, variation, or patterned meaning before stating its interpretation boundary. Report nonlinearities, thresholds, subgroup differences, mechanisms, and unexpected results only when the corresponding analysis or evidence establishes them. Do not convert a table into sentence-by-sentence coefficient narration.
 

@@ -47,7 +47,7 @@ Default mode: **full reviewer report** (not quick triage).
 - Complete story (gap → aim → method → findings → implication); match Results numbers; meet the target journal's current abstract word limit.
 
 ### Introduction
-- Problem → debate → gap → aims/RQs → contribution → roadmap
+- Problem → debate → gap → aims/RQs → contribution. Look for a roadmap only where needed or required.
 
 ### Literature
 - Organised by debate/theme; not annotated bibliography

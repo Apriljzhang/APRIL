@@ -3,6 +3,8 @@
 ## When
 Use when relations among defined nodes are the research object. Distinguish social, citation, semantic, temporal, and psychological networks because their edges have different meanings. For cross-sectional psychological networks, treat edges as model-dependent conditional associations, not temporal or causal effects.
 
+For co-occurrences of codes in defined passages or windows, switch to [epistemic network analysis](epistemic-network-analysis.md). The estimation, centrality and network comparison procedures below do not automatically apply to ENA.
+
 ## Choose the module from the RQ
 1. Use **network estimation** to describe one network's edges, uncertainty, node metrics, and optional predictability.
 2. Add **bridge analysis** only when nodes belong to defensible communities or dimensions and the RQ concerns cross-community connectivity.

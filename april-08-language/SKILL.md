@@ -93,7 +93,7 @@ Read `../references/rhetoric/empirical-storytelling.md` when editing an empirica
 Apply `../references/rhetoric/sentence-bridging.md` at every sentence boundary:
 
 1. Reopen a concept from the previous sentence as given information.
-2. Use a precise demonstrative phrase such as *this distinction*, *these findings*, or *this account*.
+2. Name the specific referent, such as *this difference in ratings*, *the second explanation* or *the link between feedback and revision*.
 3. Preserve a real connective when the relationship is addition, contrast, consequence, concession, or sequence.
 4. Combine tightly related clauses with a semicolon, conjunction, or relative clause when separation would make the prose choppy.
 
@@ -124,6 +124,12 @@ Keep critical comments specific and proportionate. They are optional unless need
 **Across each section**, vary paragraph length with the work needed to support each central claim. Read the topic sentences in sequence to check the argument. Then identify how each supporting sentence explains, substantiates, illustrates, evaluates or qualifies that paragraph’s claim. Give a new claim its own paragraph, combine material that develops the same point and remove redundant restatements. A concise distinction may need only a few sentences. A synthesis of several studies may need sustained explanation.
 
 Check both levels even when overall averages look varied. Inspect runs of similar lengths or identical sentence patterns and revise where the prose becomes mechanical. Use counts only to locate passages for review. Avoid fixed length bands, a prescribed sequence of sentence types, padding, fragments and arbitrary paragraph breaks. Preserve evidence, citations, qualifications, quotations and technical precision throughout.
+
+### Read for continuity
+
+Flag a run of two- or three-sentence paragraphs or a series of headings each followed by a single short paragraph. Where the passages develop the same idea, combine the claim, supporting detail and interpretation. Preserve distinct claims and headings needed for navigation or reporting. Avoid padding a complete paragraph.
+
+Test the transition into each example and the inference that follows it. Replace an abrupt announcement such as “RQ3 examines these relationships” with the unresolved issue that motivates the question, or remove it when the connection is already clear. Use a precise noun for the evidence, such as *interview*, *reflection*, *response*, *excerpt* or *coded passage*, and define the analytical unit when it matters.
 
 ### Information density and clarity
 

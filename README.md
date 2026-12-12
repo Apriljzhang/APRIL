@@ -60,12 +60,12 @@ JARS governs what should be reported. Method cards govern whether a design or an
 
 ## Analysis methods
 
-Stage 04 currently contains 24 method cards organised through the shared [method index](references/methods/method-index.md):
+Stage 04 contains 25 method cards organised through the shared [method index](references/methods/method-index.md):
 
-- quantitative variable-centred, comparative, multilevel, latent-variable, longitudinal, causal, Bayesian, network, and time-series approaches;
-- qualitative coding, reflexive thematic analysis, and online/virtual ethnography;
-- mixed-methods integration, Q methodology, corpus-assisted discourse analysis, and evidence synthesis;
-- configurational and computational approaches, including fsQCA and topic modelling;
+- quantitative variable-centred, comparative, multilevel, latent-variable, longitudinal, causal, Bayesian, network, and time-series approaches.
+- qualitative coding, reflexive thematic analysis, and online/virtual ethnography.
+- mixed-methods integration, Q methodology, corpus-assisted discourse analysis, and evidence synthesis.
+- configurational and computational approaches, including fsQCA, topic modelling and [epistemic network analysis (ENA)](april-04-analysis/methods/epistemic-network-analysis.md).
 - supporting cards for power/precision and reproducible implementation in Stata, R, or Python.
 
 APRIL selects methods from the research question, estimand or qualitative objective, design, outcome/data form, dependence, measurement, and claim boundary—not from whichever model produces a preferred result.

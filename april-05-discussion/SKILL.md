@@ -37,7 +37,7 @@ After the RQ-ordered interpretation, organise the remaining material within Disc
 These components stay inside Discussion. Any separate Conclusion closes the paper without new evidence; combine Discussion and Conclusion only when expressly selected or required. Do not fabricate references, findings or policy claims to fill this outline.
 
 ## Workflow
-1. Orient the reader within the RQ-ordered structure above, restating key findings concisely in plain British English (no new analyses). Keep the study's current findings visibly active throughout the section: each interpretive paragraph should be anchored in a specific verified pattern, theme, contrast, or participant account from this study.
+1. Orient the reader within the RQ-ordered structure above, restating key findings concisely in plain British English (no new analyses). Keep the study's current findings visibly active throughout the section: each interpretive paragraph should be anchored in a specific verified pattern, theme, contrast, or participant example from this study.
 2. For each major finding: empirical anchor → literature link → explanation or warrant → boundary conditions → contribution or implication, using only the moves supported by the evidence. Avoid paragraphs that drift into a generic literature review or mention a finding only in passing.
    - Give each paragraph a topic sentence that states its interpretive claim. Use subsequent sentences to develop that claim through study evidence, comparison with prior research, explanation, qualification, alternatives, or implications. The order is flexible, but the logic must remain traceable.
    - Maintain cohesion across paragraphs by signalling whether the next paragraph extends, qualifies, contrasts with, or integrates the previous interpretation. Vary paragraph length according to the interpretive work; do not force uniformity or add filler.
@@ -49,6 +49,14 @@ These components stay inside Discussion. Any separate Conclusion closes the pape
 8. Optional Toulmin structure for contested claims (claim–data–warrant–backing–qualifier–rebuttal).
 9. Use relevant `april-08-language` guidance within the authorised Discussion work for hedging, natural language dynamics, and Phrasebank discussing-findings moves; do not automatically launch a separate manuscript-wide editing pass. Ensure the closing move states the study's bounded contribution and hands a clear take-away to any separate Conclusion without adding evidence.
 
+## Which explanations belong here?
+
+Trace an explanatory theme back to the specific pattern it illuminates. A theme can identify conditions under which participants acted without explaining why another code was rare. Report the evidenced connection in Findings. In Discussion, compare it with directly relevant empirical work, including recent studies where available. Reuse sources introduced in the literature review when they bear on the finding. Add a new source when an unexpected result or a distinct explanation requires it.
+
+Present a literature-supported possibility as tentative and state what remains untested. If neither the data nor previous work support a proposed explanation, leave it open and identify a way to investigate it. Put differences in prompts, recall or opportunities to respond under limitations when they constrain interpretation. Combine related limits and follow-up designs in a concise paragraph when feasible.
+
+Close with what the evidence changes about the original problem. Derive each practical recommendation from a specific finding, identify who can act and distinguish proposed benefits from demonstrated effects.
+
 ## Optional narrative enhancement
 
 When the user asks for stronger storytelling or narrative depth, read `../references/rhetoric/empirical-storytelling.md`. A useful optional sequence is empirical answer → literature relation → tested mechanism or proposed explanation → evidenced condition/boundary → alternative explanation → contribution. Discuss a surprising, contradictory, null, or deviant pattern only when it genuinely changes the interpretation. These moves are not compulsory Discussion elements.
@@ -56,7 +64,7 @@ When the user asks for stronger storytelling or narrative depth, read `../refere
 ## Integrity
 Never invent citations or pages. Do not introduce new results.
 
-For cross-sectional network findings, describe edges as model-dependent conditional associations. Do not recast central, predictable, or bridge nodes as causes, mechanisms, or intervention targets. Treat a nonsignificant NCT as failure to detect a difference, not proof that networks are equal.
+For ENA, interpret edge weights as coded connections under the specified window and weighting rules. For cross-sectional psychological networks that estimate conditional associations, describe edges as model-dependent conditional associations. Do not recast central, predictable, or bridge nodes as causes, mechanisms, or intervention targets. Treat a nonsignificant NCT as failure to detect a difference, not proof that networks are equal.
 
 
 ---

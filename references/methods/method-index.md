@@ -90,7 +90,8 @@ Name the strand or synthesis subtype explicitly. Coexistence of numerical and te
 | Analytical family | Goal | Card |
 |---|---|---|
 | Set-theoretic/configurational | Necessity, sufficiency, equifinality, and asymmetric configurations | `fsqca.md` |
-| Network/computational | Network estimation, bridge analysis, or two-network comparison/NCT | `network-analysis.md` |
+| Network/computational | Psychological network estimation, bridge analysis or two-network comparison/NCT | `network-analysis.md` |
+| Epistemic network analysis (ENA) | Model connections among codes within defined passages or windows and compare patterns across units | [epistemic-network-analysis.md](../../april-04-analysis/methods/epistemic-network-analysis.md) |
 | Computational text analysis | LDA, STM, BERTopic/embedding-based topic models, and related validation | `topic-modeling.md` |
 
 These methods often use quantitative estimation, but their research objects and inferential logic differ from standard variable-centred regression. Topic and network outputs still require substantive interpretation; fsQCA configurations are not net effects.
@@ -107,7 +108,7 @@ Support cards do not define the substantive method.
 ## Boundary and cross-route rules
 - Keep observed-variable mediation/moderation distinct from latent-variable SEM; use both cards when the analysis genuinely combines them.
 - Keep LCA and LPA separate according to indicator type; do not use generic clustering as an unacknowledged substitute.
-- Use network analysis only when relations among nodes are the research object; use regression/SEM when directional effects or latent constructs are primary.
+- Use ENA for coded connections in context, content analysis for categories and counts, and sequential methods for transitions. For conditional associations among measured variables use the psychological network route. Choose regression or SEM when the question concerns predictors or latent constructs.
 - Use topic modelling for computational lexical structure, corpus-assisted discourse for iterative quantitative-contextual discourse analysis, and qualitative coding for interpretive coding without a topic model.
 - Treat fsQCA and regression/SEM as distinct configurational and net-effect analyses. If both are justified, execute them separately and integrate conclusions explicitly.
 - Route each evidence-synthesis subtype to its own standards and estimands; do not blend meta-analysis, qualitative synthesis, and scoping review procedures.

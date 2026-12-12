@@ -23,13 +23,25 @@ Build a credible, synthesised evidence base. Prefer the user’s local library a
 1. **Scope the search** — databases/years/inclusion–exclusion; record a search log.
 2. **Collect** — public sources and/or local Zotero (see Zotero section).
 3. **Triage** — living matrix: claim → source → quality/role (support, conflict, method).
-4. **Synthesise by debate/theme**, not paper-by-paper dumping. When developing the empirical research story, read `../references/rhetoric/empirical-storytelling.md` and organise the evidence as established account → tension or scope limit → complementary/competing account → unresolved discriminating question. Do not manufacture a debate the sources do not support.
+4. **Synthesise by debate/theme**, not paper-by-paper dumping. When developing the empirical research story, read `../references/rhetoric/empirical-storytelling.md` and show what earlier studies establish, where the evidence is limited, which explanations remain viable and what would help distinguish them. Do not manufacture a debate the sources do not support.
    - Build each substantive paragraph around a topic sentence that makes a clear, defensible claim. Use the remaining sentences to support, qualify, exemplify, or explain that claim with verified literature. The order may vary, but every sentence should have an identifiable relationship to the paragraph's controlling claim.
    - Maintain cohesion within and between paragraphs: move from established knowledge to tension, interpretation, or implication; use explicit lexical or logical links; and make the final sentence prepare the next paragraph when the argument continues.
    - Let paragraph length follow the complexity of the scholarly move. Audit conspicuous runs of similarly sized paragraphs, including narrow bands such as 85–115 words, but do not pad, fragment, or impose artificial variation. Revise structure only when variation improves argument, evidence integration, or readability.
 5. **Pin quotes** from local PDFs when page-accurate citation is needed. Read `../references/evidence/pdf-quote-search.md` before running APRIL's integrated locator.
 6. **Integrity gate** — no invented DOIs/pages; flag unverified items.
 7. Hand matrix to methodology or drafting stages.
+
+## Relevance to the questions
+
+- Give each subsection a job in the [argument](../references/core/manuscript-contract.md#argument-check). Start with its focal construct, explain its relevance to the study and introduce any organising framework before reviewing evidence by dimension. Keep adjacent concepts separate. Distinguish established dimensions from possible extensions suggested by the data.
+- For a broad literature, first signal the distribution of evidence across topics or perspectives. Then develop the studies that clarify the question, including enough context, method and outcome to evaluate the comparison. Explain how a task-specific example bears on the wider claim. Ground claims of neglect in the scope of the search.
+- Check that a reader can infer why each RQ matters from the unresolved issues. A gap may motivate several questions. Avoid turning every paragraph ending into an announcement of the next section.
+
+## Citation decisions
+
+Identify what each citation establishes. Prefer direct, credible evidence for consequential claims. Retain a unique source even if used once, including an original instrument, method or conflicting result. Remove peripheral citations only within an authorised edit and check whether the remaining claim still has adequate support. Frequency, prestige and publication date alone cannot settle relevance.
+
+For a cross-section citation review, keep the Introduction selective, develop the central evidence in the Literature Review and reuse it where the Discussion directly compares findings. Add verified sources for unexpected results or a distinct explanatory need. Check the full article, notes and appendices before deleting a reference. Preserve necessary methodological citations and exact quotation sources.
 
 ## Theoretical framework requests
 

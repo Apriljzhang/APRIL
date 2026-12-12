@@ -39,6 +39,12 @@ Judge smoothness through logical progression and reader understanding, not drama
 
 When checking Discussion promise and delivery, use [stage 05's RQ-ordered organisation](../april-05-discussion/SKILL.md) as the structural reference: does the reader find each stated question's answer and its interpretation? Keep this a first-reader comment check, not permission to draft or run the Discussion stage.
 
+## Read the opening sentences in sequence
+
+For a manuscript or connected sections, extract the actual first sentence of each substantive paragraph in order, retaining headings and locations. Exclude stand-alone quotations, labels and captions from this diagnostic. Read the sequence without supplying transitions from memory. Can a reader trace the problem, gap, questions, evidence, answers and contribution across the sections provided?
+
+Check each apparent jump against the full paragraphs. An opening sentence may legitimately prepare a later claim. Look for unsupported changes of topic, examples with no stated purpose, abrupt RQ announcements and several openings that make the same point. Recheck references such as “this link” against the named codes and the figure. Keep the sequence internal unless requested. In review mode, identify the missing connection and its location. Revise only in authorised edit mode.
+
 ## What deserves a comment
 
 - **Empty or circular wording:** generic claims, inflated metadiscourse, recycled claims or restated definitions that add no concrete meaning, explanation, warranted qualification or useful orientation. Explain what the reader still needs rather than labelling text “empty” without evidence.

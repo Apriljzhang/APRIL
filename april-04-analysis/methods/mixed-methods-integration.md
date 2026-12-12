@@ -13,6 +13,13 @@ Use when quantitative and qualitative strands must be integrated to answer a mix
 7. Assess quality within each strand and then the warrant for the integrated meta-inference. Preserve unresolved contradictions rather than forcing agreement.
 8. Report what was learned from integration that neither strand could establish alone.
 
+## Compare evidence for the same question
+
+- Align each strand by construct, task, time frame, prompt, sample, unit and denominator. Verify any participant linkage before making individual comparisons. If survey responses guided recruitment, report that connection precisely. Claim that results shaped interview questions only when documented.
+- Distinguish ratings of a practice, the number of distinct practices, participants who mention one, repeated mentions and normalised code connections. High ratings do not establish frequent observed use or high proficiency. A low mention count alone cannot establish absence. Where a practice is described without a formal label, check the original wording before inferring a conceptual distinction.
+- Keep a traceable mapping from observed and newly identified practices to broader categories. Document how overlaps and unmapped cases are handled. Reuse the mapping for [ENA](epistemic-network-analysis.md) where appropriate. Deduplicate participants within a category when reporting its reach. Summing subcategories can count the same participant several times.
+- Write a combined answer where constructs align. For example, high ratings and many distinct examples may indicate recognition and variety. High ratings alongside few volunteered examples merit a separate explanation of what each measure captures. Keep differences between sources visible when they affect the inference.
+
 ## Do not
 - Present separate quantitative and qualitative sections and call their coexistence integration.
 - Let the larger or statistically significant strand automatically overrule the other.

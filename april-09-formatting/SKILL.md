@@ -27,7 +27,7 @@ Apply the shared [plain paragraph settings rule](../references/core/manuscript-h
 
 ## House preparation and journal adaptation
 
-For manuscript preparation, apply the standing house rules first. Then, when a target journal/submission version is in scope, check the current official journal instructions and adapt the journal-ready final in its journal-named submission folder, preserving the house-preparation state internally when needed; a separate generic final is retained only for a meaningful continuing purpose. In audit mode report the differences without changing files; in fix mode deliver the comprehensive final in the appropriate project/journal location, with a separate generic final only when meaningfully needed and no stage-by-stage deliverables. A narrow house-only or element-level task remains narrow.
+Apply the standing house rules first. When journal adaptation is authorised, retain the house working copy and adapt a separate submission version in the journal folder. Keep internal working material outside the submission package. In audit mode, report the differences without changing files. In fix mode, deliver the requested final versions without extra intermediate copies. Keep a narrow task narrow.
 
 Journal-specific required presentation governs the journal-adapted version, including requirements that alter house numbering, page breaks, alignment or ancillary placement. These adaptations do not permanently change the global house policy. Report the adaptations; do not repeatedly seek permission for journal formatting already authorised by this workflow. Resolve factual gaps separately rather than inventing declarations.
 
@@ -40,6 +40,13 @@ Journal-specific required presentation governs the journal-adapted version, incl
 5. Change figure fonts only when an editable source supports a faithful export. Preserve plotted data, scales, labels and scientific encodings; do not silently redraw a scientific figure or substitute an approximation. Flag inaccessible figure sources or fonts.
 
 For the Discussion structure check, use [stage 05's RQ-ordered organisation](../april-05-discussion/SKILL.md). Flag substantive order/placement issues for the author; this check does not authorise rewriting the Discussion or generating missing implications.
+
+## Submission files and portal fields
+
+1. Check the current official instructions for the article type, review model and submission stage. For each item, distinguish required, recommended, optional, prohibited and unverified. Record where it belongs and the supporting instruction. Separate manuscript requirements from portal fields, title pages, cover letters, supplementary files and post-acceptance requirements.
+2. Include the minimum required and explicitly requested material. Check author contributions, CRediT roles and line numbering individually. A portal field alone gives no basis for duplicating text in the manuscript. A portal entry also cannot replace an explicitly required in-file statement. Flag conflicts and unknowns, including any required disclosure still missing, before calling a package ready.
+3. For paired versions, inspect the latest user edits in both before revising. Preserve approved terminology, abbreviations and declarations. Apply authorised shared edits consistently and keep identifying material in its permitted location. Resolve genuine conflicts from the source or ask a focused question. Preserve ordinary references unless a specific blinding rule applies.
+4. Compare the saved versions for unintended differences in the abstract, body, tables, figures, citations, references and supplements. Check the blinded file for identifiers in visible text, file properties, tracked changes, comments, links, headers, embedded objects and filenames. Report any unresolved conflict with preserving review history. Do not propagate identifiers into the blinded copy.
 
 ## Journal-required ancillary matter
 

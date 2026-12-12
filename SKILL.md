@@ -28,14 +28,14 @@ Read `references/core/operating-contract.md` before routing or producing work. U
 | 01 | `april-01-ideation` | Shape topic, purpose, and RQs |
 | 02 | `april-02-literature` | Search and synthesise literature |
 | 03 | `april-03-methodology` | Design the study |
-| 04 | `april-04-analysis` | Analyse data and write findings |
+| 04 | `april-04-analysis` | Analyse data, including epistemic network analysis (ENA), and integrate findings by research question |
 | 05 | `april-05-discussion` | Interpret findings in RQ order, then warranted implications, limitations and future research |
 | 06 | `april-06-framing` | Write the Introduction or Conclusion |
 | 07 | `april-07-abstract` | Write or revise the evidence-bounded abstract |
 | 08 | `april-08-language` | Polish academic language while preserving meaning |
 | 09 | `april-09-formatting` | House preparation, audit/fixes, authorship/Word properties and journal adaptation |
 | 10 | `april-10-review` | Review like an editor/referee |
-| 11 | `april-11-revision` | Revise and write the response letter |
+| 11 | `april-11-revision` | Revise from author instructions or reviewer comments and prepare requested responses |
 | 12 | `april-12-email` | Write clean, clear, warm professional and academic emails |
 | 13 | `april-13-fresh-eyes` | Check post-revision sentence contribution, research-story progression and possible residue through anchored comments |
 
@@ -54,6 +54,12 @@ Stage 12 is a professional correspondence extension. Route email drafting, repli
 3. For analysis, open `references/methods/method-index.md`, identify the primary approach and analytical family, then load the primary method card. Add support cards or separately specified substantive cards only when the RQs and integration plan justify them.
 4. Preserve the fields in `references/core/manuscript-contract.md` across stages. Do not silently change them. Persist the contract only when requested or when durable cross-stage state is integral to the authorised workflow.
 5. Treat each stage's `references/*sources.md` file as provenance. Read it when checking the basis of guidance, not for routine execution.
+
+## Continuity across stages
+
+Use the [argument check](references/core/manuscript-contract.md#argument-check) when framing a study, integrating findings or revising linked sections. Revisit the affected links when a question, dataset, central finding or contribution changes. Keep this check internal unless the user requests it. For a local edit, flag consequential issues elsewhere without rewriting other sections.
+
+When a task involves both identified and anonymous files, follow the [submission checks](april-09-formatting/SKILL.md#submission-files-and-portal-fields) and preserve the author's latest edits. A question about an existing choice calls for an explanation unless an edit is also requested.
 
 ## April's vocabulary and phrasing
 

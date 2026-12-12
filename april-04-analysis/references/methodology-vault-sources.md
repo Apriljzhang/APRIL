@@ -2,8 +2,8 @@
 
 ## Local corpus
 
-- PDF source root: `/Users/ajz/Library/CloudStorage/OneDrive-Personal/Academic-📖Reading/01 Sources/03 Methodology`
-- Markdown mirror root: `/Users/ajz/Library/CloudStorage/OneDrive-Personal/Academic-📖Reading/02 markdown/03 methodology`
+- In the active academic reading vault, locate PDFs under `01 Source PDFs/03 Methodology`.
+- Locate extracted Markdown under `02 Extracted Markdown/03 Methodology` in the same vault.
 - Filing rule: every PDF and complete MinerU package belongs in a method-specific folder; cross-method reporting material belongs in `00-general-methodology-reporting`.
 - Temporary extraction buckets are not part of the vault structure; generated packages are filed directly under the relevant method.
 

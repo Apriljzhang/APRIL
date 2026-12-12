@@ -28,7 +28,7 @@ Decide **whether** the design fits the RQs. Critique weaknesses. Produce diagram
    - DiD vs IV vs other identification
    - conventional DiD/TWFE vs Callaway–Sant'Anna group-time effects for staggered adoption: read `references/csdid-design.md` and lock the estimand, comparison group, timing, and identifying assumptions before implementation
    - fsQCA (configurational sufficiency/necessity) vs net-effects regression/SEM
-   - cross-sectional network analysis vs regression/SEM/latent-variable models: use a network only when conditional relations among nodes are the research object
+   - psychological networks for conditional associations among variables, or [epistemic network analysis (ENA)](../april-04-analysis/methods/epistemic-network-analysis.md) for patterns of connections among codes in a defined context. Check whether simple frequencies already answer the question.
    - one-network estimation vs bridge analysis vs two-network comparison/NCT: require defensible communities for bridge metrics and two commensurable networks for NCT
 4. Specify sampling, measures, procedures, analysis plan, ethics. Explain why each consequential choice can answer the RQ or address a named validity threat; do not report only how the procedure will be performed.
 5. List validity threats and mitigations.
@@ -36,6 +36,14 @@ Decide **whether** the design fits the RQs. Critique weaknesses. Produce diagram
 7. Name the primary `april-04-analysis/methods/*.md` card to execute next. For a justified multi-method design, name each additional substantive card, the distinct RQ/estimand it serves, execution order, and integration point.
 
 Optional narrative enhancement: when the user asks for an explanatory story, read `../references/rhetoric/empirical-storytelling.md` and distinguish the phenomenon, directly examined mechanism, and tested condition or boundary. Do not add analyses merely to complete that narrative pattern.
+
+## Writing Methods from study materials
+
+Map each question to the data source, analytical unit, procedure and intended answer. Explain unfamiliar methods in plain language, including what is compared or counted and why a simpler alternative would or would not suffice. Use a compact paragraph per distinct method when feasible, with a table only if it clarifies a complex mapping.
+
+Place recruitment and selection with participants. Keep instrument development, adaptation, revision and scoring coherent. When drawing on a larger study, verify the exact version, items and sample used here. Explain consequential exclusions, changes to coding and implications for interpretation. Omit incidental project history. Report what was actually done and preserve real uncertainties outside submission prose until resolved.
+
+For mixed methods, specify whether a prior phase informed recruitment, instrument design, follow-up questions, analysis or interpretation. Selection based on questionnaire responses alone cannot establish that survey results shaped interview questions. Explain how the strands inform the answer and whether records can be linked.
 
 ## Structural equation modelling design
 

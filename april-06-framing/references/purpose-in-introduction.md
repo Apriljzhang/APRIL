@@ -5,7 +5,7 @@ Use with `../../references/framing/purpose-statements.md`. Draws on USC-style in
 ## Introduction spine (APRIL)
 1. **Territory** — importance of the topic (world and/or discipline).
 2. **Niche** — gap, conflict, or unresolved need (evidenced).
-3. **Occupy** — purpose statement; RQs/hypotheses; brief design; contribution; roadmap.
+3. **Occupy the niche.** State the purpose, relevant questions or hypotheses, brief design and intended contribution.
 
 ## Where the purpose sits
 Usually late in the Introduction (after problem and gap): past or present tense is field-dependent (“The purpose of this study was/is to …”). Follow with design rationale in one or two sentences, then RQs if not already listed.
@@ -14,7 +14,7 @@ Usually late in the Introduction (after problem and gap): past or present tense 
 - [ ] Problem ≠ purpose ≠ RQs (three distinct jobs)
 - [ ] Purpose names intent, core constructs/phenomenon, and population/setting
 - [ ] Delimitations stated as design choices
-- [ ] Roadmap ends the Introduction
+- [ ] The closing move clarifies the contribution. A roadmap appears only where needed or requested.
 - [ ] No dictionary-definition opener; no invented gap
 
 ## Cross-links

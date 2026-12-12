@@ -36,6 +36,12 @@ Background or problem → aim or research question → method → key results �
 - Do not include citations, undefined abbreviations, quotations, tables, or information absent from the article unless the journal explicitly requires them.
 - Apply `../april-08-language/SKILL.md` and verify the final count using `../april-09-formatting/SKILL.md`.
 
+## Check the takeaway
+
+Start from the verified answers to the questions. Select the pattern that changes how readers understand the problem and retain any material exception. Name the sources once in the methods summary. Synthesise compatible findings in the results sentences and separate sources only where their differences matter. Preserve the distinction between what participants reported and what was directly measured.
+
+Check the final sentence against the [article’s central contribution](../references/core/manuscript-contract.md#argument-check). A reader should understand what was learned and its scope. Avoid a list of tests, a generic call for further research or a claim that exceeds the strongest evidence.
+
 ## JARS abstract check
 
 Read `../references/reporting/reporting-router.md` and the complete applicable checklist. Include objectives; participants or data sources; method; principal findings; effect sizes and confidence intervals when quantitative; design and analytic strategy when qualitative; the mixed-methods design and integration result when mixed; and relevant race, ethnicity, or cultural context when applicable.

@@ -17,6 +17,8 @@ Read `../references/core/manuscript-contract.md` before judging consistency and 
 ## Goal
 Stress-test the manuscript before submission/revision.
 
+For the supplied scope, apply the [argument check](../references/core/manuscript-contract.md#argument-check). Identify where an answer relies on a different construct, source or unit from the question. Check that a later explanatory finding addresses the earlier pattern and that the claimed contribution follows. Locate the first break in the reasoning and explain its consequences. Count a shared problem once.
+
 ## Multi-persona pass (run in order)
 1. **Methodologist** — design, assumptions, analysis–claim fit, missing diagnostics.
 2. **Literature scholar** — coverage, outdated hubs, straw-man gaps, citation integrity.
@@ -27,7 +29,7 @@ Stress-test the manuscript before submission/revision.
 7. **SSCI / journal editor bar** — fit to outlet, desk-reject risks, reviewer flashpoints. Use `references/ssci-editor-bar.md`.
 
 ## Output format
-For each persona: 3–7 concrete issues ranked P0/P1/P2 with suggested fix location (section).
+For each applicable perspective, report up to seven substantiated issues ranked P0/P1/P2 with the location for a fix. Where no concern is supported, say so briefly.
 End with a **priority fix list** (max 10) for `april-11-revision`, using `references/revision-roadmap.md`.
 
 When the absent-author screen runs, add its separate W/R/Q/flags/auditability card, location-and-quotation evidence table, counter-evidence, neutral review-ready paragraph, and confidential editor questions. Keep its ratings distinct from the P0/P1/P2 repair priorities and from the manuscript's acceptance recommendation.

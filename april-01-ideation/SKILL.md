@@ -19,6 +19,10 @@ Use `../references/core/manuscript-contract.md` to distinguish verified facts, p
 ## Goal
 Move from vague interest to a workable agenda: topic → gap → RQs/hypotheses → scope.
 
+When developing questions from existing data, distinguish what each source measures, what participants describe and what remains unobserved. Compare candidate questions against the available evidence before proposing a method. Treat a familiar construct from another project as a candidate only when the present problem warrants it.
+
+If verified findings are already available, use the [argument check](../references/core/manuscript-contract.md#argument-check) to revisit the contribution. Explain what the findings change about the initial expectation. Preserve the original question and identify any proposed reframing or newly exploratory question for the author's decision.
+
 ## Modes
 
 ### A. Active decision-tree interview

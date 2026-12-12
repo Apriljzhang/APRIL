@@ -3,9 +3,9 @@ name: april-04-analysis
 description: >-
   APRIL stage 04: empirical data analysis and findings. Use when Codex receives
   data, variable descriptions, research questions, or hypotheses and must select
-  a justified quantitative, qualitative, mixed, computational, longitudinal, or
-  causal method; execute baseline models, heterogeneity analyses, and robustness
-  checks; produce reproducible academic tables and figures; interpret findings;
+  a justified quantitative, qualitative, mixed, computational (including
+  epistemic network analysis or ENA), longitudinal, or causal method; execute
+  baseline models, heterogeneity analyses, and robustness checks; produce reproducible academic tables and figures; interpret findings;
   execute R code through a supervised live RStudio session when requested; or
   draft evidence-bounded Results/Findings and Discussion-ready prose. Produce
   only the analysis outputs or sections the user requests; never expand an
@@ -30,7 +30,7 @@ Select, execute, diagnose, and report the requested defensible substantive analy
 4. Open the primary substantive file under `methods/`; record why its approach and family match the RQ, outcome/data form, design, dependence, and estimand. For a causal RQ, record the intervention, counterfactual, assignment timeline, DAG/design diagram, and identification assumptions before choosing a design module. The causal card contains alternative modules; do not run them all by default. Add a second substantive card only for a distinct RQ or genuinely multi-method design, and execute it as a separately specified analysis before integration.
 5. Read `references/method-citations.md`; route each methodological claim to a source listed for that card and verify page-specific claims in the local PDF/Markdown.
 6. Use `methods/tooling-stata-r-python.md` and `methods/power-analysis.md` only as support cards when needed. For an explicitly requested live RStudio session, also read `references/rstudio-execution.md` before connecting or executing code.
-7. For reflexive TA, follow the detailed guide under `references/rta/`; it remains part of Stage 04.
+7. For reflexive thematic analysis, follow `references/rta/`. For connections among codes in discourse, read [epistemic network analysis](methods/epistemic-network-analysis.md). For questions drawing on multiple strands, read [mixed-methods integration](methods/mixed-methods-integration.md).
 8. When the user specifically requests research-story development, narrative depth, or a story-led empirical figure, read `../references/rhetoric/empirical-storytelling.md`. Treat it as optional presentation guidance, and stop before an untested mechanism or full Discussion.
 9. Lock the verified Results/Findings before interpretation. For a full Discussion, pass the locked findings to `april-05-discussion`; style later with `april-08-language`.
 
@@ -50,6 +50,13 @@ Select, execute, diagnose, and report the requested defensible substantive analy
 - Match numbers in prose to tables exactly.
 - When drafting Results prose, prefer a bounded description of the verified empirical pattern over coefficient-by-coefficient table narration. This is a presentation preference, not an extra analytical requirement. Never invent a nonlinearity, threshold, subgroup story, mechanism, or surprise that the analysis did not establish.
 - Separate analytic validity from reporting completeness: JARS can reveal omissions but cannot validate a model or identification strategy.
+
+## Writing findings
+
+- Organise the requested findings by question and substantive pattern. Lead with the answer, show the evidence and interpret what it means within the dataset. Integrate comparable findings from different analyses at that point. Distinguish genuine disagreement between sources from an error in coding or reporting. Resolve errors before drafting affected claims. Explain genuine discrepancies as far as the data allow and preserve the rest for Discussion.
+- Introduce each theme with its central claim. Explain how an extract supports it and where other cases qualify it. When a later question asks why a pattern occurred, identify which aspect each theme helps explain. Do not force every pattern to have a matching theme.
+- State what a rating measures, how close the estimates are and what the design permits. If correcting for multiple tests, verify the test family, raw and adjusted values and decision rule before interpreting contrasts. Report exploratory comparisons as such. A non-significant difference alone cannot establish equivalence.
+- Give each table or figure a distinct job. Verify totals against the counting rule. In prose name the variables or codes, the comparison and its meaning. For a sensitivity check, identify the concern, what changed in the analysis and which conclusion held or changed. Avoid unexplained references such as “this link remained strongest”.
 
 ## JARS (Results / Findings)
 Read `../references/reporting/reporting-router.md`, then use the complete applicable checklist:
