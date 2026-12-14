@@ -66,6 +66,14 @@ Usage guidance: expresses a change in direction, emphasis or position, often a d
 
 Illustrative wording, not a research finding: "The discussion veered towards procedural concerns."
 
+### de facto
+
+April prefers to use *de facto* more often in her academic prose. Confirmed 20261214.
+
+Use *de facto* for a role, rule or standard that exists in practice, especially when its formal status differs or remains unspecified. Check that the evidence supports the role attributed to it.
+
+Illustrative wording only. “Teachers routinely referred to the sample essays to resolve disagreements over marks, so the essays became the de facto marking standard.”
+
 ## Expressions to avoid
 
 ### together
