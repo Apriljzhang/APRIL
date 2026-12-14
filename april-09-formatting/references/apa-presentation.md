@@ -14,7 +14,7 @@ APA has **five** heading levels, using only as many as the hierarchy needs. Do n
 | 4 | Indented, bold, ending with a full stop; text continues on the same line |
 | 5 | Indented, bold italic, ending with a full stop; text continues on the same line |
 
-Twelve-point Times New Roman is an accepted APA font. April has selected that uniform 12-point baseline for the title, body, headings and page numbers; the policy applies it throughout manuscript text. APA does not prescribe the tentative enlarged 16/14/12-point ladder. Within figure images APA recommends sans serif 8–14 pt; April instead requires Times New Roman. [Official font guidance](https://apastyle.apa.org/style-grammar-guidelines/paper-format/font).
+Twelve-point Times New Roman is an accepted APA font. April uses 12 pt Times New Roman throughout the manuscript except for table notes. APA does not prescribe the tentative enlarged 16/14/12-point ladder. Within figure images APA recommends sans serif 8–14 pt; April instead requires Times New Roman. [Official font guidance](https://apastyle.apa.org/style-grammar-guidelines/paper-format/font).
 
 April's **all-left heading alignment** overrides centred Level 1. Levels 4/5 retain APA's run-in bold/bold-italic structure and 0.5-inch first-line indentation: paragraph alignment remains left, so these are compatible. Use visible formatting to distinguish headings. Under April’s plain paragraph default, semantic Word heading/outline levels and heading-linked multilevel numbering require her explicit request; APA’s visual heading hierarchy does not itself authorise these Word settings. Her latest manuscript choice is APA title case; preserve unrelated prose/global preferences. Her named Introduction also overrides APA's usual opening under the repeated paper title.
 
@@ -32,7 +32,7 @@ APA's [page order](https://apastyle.apa.org/style-grammar-guidelines/paper-forma
 
 APA uses a bold table/figure number above an italic title-case title, with notes below **only when needed**. Apply the policy's minimum-necessary-note rule; do not remove essential interpretation details or required attribution. Table bodies may use single, 1.5 or double spacing for readability; number, title and notes remain double spaced. [Tables](https://apastyle.apa.org/style-grammar-guidelines/tables-figures/tables), [figures](https://apastyle.apa.org/style-grammar-guidelines/tables-figures/figures).
 
-Sparse horizontal rules are consistent with APA; April's three-line, black-on-white table default has the justified exceptions stated in her policy. It is not a claim that every APA table has exactly three rules.
+April’s house style uses three-line tables with 10 pt Times New Roman notes directly below the bottom rule. The [standing policy](../../references/core/manuscript-house-style.md#presentation) covers exceptions. Table contents and figure notes retain the 12 pt default.
 
 Each [appendix](https://apastyle.apa.org/style-grammar-guidelines/paper-format/appendices) starts on a new final page, with label and title on separate lines, and is referred to in the text. Appendix citations belong in the main reference list. April's left-alignment preference overrides APA's centred appendix labels/titles.
 

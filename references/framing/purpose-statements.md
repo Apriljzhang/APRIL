@@ -46,7 +46,7 @@ Include, as relevant:
 **Delimitations (design choices, not post-hoc limitations):** state what the study deliberately will *not* cover and why (feasibility, focus, theory). Save discovered weaknesses for Discussion limitations.
 
 ## Research questions
-- Open with the problem; let RQs be answerable with the planned design (`april-03-methodology`).
+- Link the RQs to the research problem and ensure that the planned design can answer them (`april-03-methodology`).
 - Align verbs: explore/understand → qualitative; estimate/test/predict → quantitative; integrate → mixed.
 - If confirmatory, add hypotheses after RQs (or instead, if the field prefers hypotheses only).
 - Mark **primary / secondary / exploratory** aims early (JARS–Quant); keep that tagging through analysis and discussion.

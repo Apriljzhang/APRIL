@@ -13,13 +13,19 @@ description: >-
 
 Read `../references/core/operating-contract.md`, then [the standing manuscript rules](../references/core/manuscript-house-style.md), the single source of truth. Use `../references/core/manuscript-contract.md` for known target requirements and locked decisions. Preserve British English and existing prose preferences without applying language edits.
 
-Read [the concise APA presentation reference](references/apa-presentation.md) to distinguish official APA 7 baseline rules, JARS reporting requirements and April's house overrides. Use the chosen uniform 12-point Times New Roman and APA five-level hierarchy as needed, with the policy's left alignment; do not infer a 16/14/12-point ladder or a three-level cap.
+Read [the concise APA presentation reference](references/apa-presentation.md) to distinguish official APA 7 baseline rules, JARS reporting requirements and April's house overrides. Use 12 pt Times New Roman by default, with the table-note exception below. Apply the APA five-level hierarchy as needed with the policy’s left alignment. Do not infer a 16/14/12-point ladder or a three-level cap.
 
 - **Check only** is the default for an audit, check, or unspecified invocation: report located issues and make no document changes.
 - **Fix** applies when the user asks to format, correct, or fix presentation. Make only authorised formatting/metadata corrections and deliver one comprehensive final copy, preserving original user files; follow an explicit in-place request. Do not ask again when permission to fix is already clear.
 - This skill's creation or availability does not authorise processing any manuscript. Never run Fresh Eyes automatically. If both are requested, keep the outputs and purposes distinct.
 
 This is APRIL's single Formatting sub-skill: it combines the existing journal/APA/length/export guidance with today's standing-rule audit, controlled fixes, author-information consistency and Word-property checks. Do not route to a second Formatting skill.
+
+## Tables and notes
+
+Apply the [house table rules](../references/core/manuscript-house-style.md#presentation) to the main text and appendices. Use three-line tables with black horizontal rules at the top, below the column headings and at the bottom. Omit vertical borders, internal gridlines and shading.
+
+Place any table notes directly below the bottom rule, outside the table. Use left-aligned 10 pt Times New Roman for the entire note, including the italic *Note.* label where applicable. Keep table numbers, titles, column headings, cell text and figure notes at 12 pt. Include notes only when needed for interpretation or attribution.
 
 ## Plain paragraph default
 
@@ -87,7 +93,7 @@ Audit the actual DOCX `docProps/core.xml` and `docProps/app.xml`, not merely the
 
 Use the available Word/document skill and its existing tools for DOCX operations; use the PDF skill when relevant. Preserve the source, comments, pending revisions and package parts. Prefer surgical edits over a conversion that loses unsupported features.
 
-- Verify structure as well as appearance: effective paragraph alignment across title/byline/author information, other front matter, body, tables, captions, notes, references and appendices; the page-number exception and preserved indents; visible heading numbering starting at `1. Introduction`, with heading-linked multilevel numbering only when explicitly requested, unnumbered title/authors/Abstract/Keywords/Highlights, no skipped/doubled section numbers, numbering glyphs matching heading bold/bold-italic/font/size/colour through effective `word/numbering.xml` level/override run properties as well as text runs, and rendered/cross-reference agreement; section numbering must not silently change the independent `PAGE` sequence; plain paragraph settings in direct formatting and inherited styles, including table cells; manual page starts and any explicitly authorised pagination properties; `PAGE` field instructions, placement and font; table borders/shading; applied text colours/fonts; quote styling; and core/app properties. Inspect all relevant sections, including first/even-page header variants.
+- Verify structure as well as appearance: effective paragraph alignment across title/byline/author information, other front matter, body, tables, captions, notes, references and appendices; the page-number exception and preserved indents; visible heading numbering starting at `1. Introduction`, with heading-linked multilevel numbering only when explicitly requested, unnumbered title/authors/Abstract/Keywords/Highlights, no skipped/doubled section numbers, numbering glyphs matching heading bold/bold-italic/font/size/colour through effective `word/numbering.xml` level/override run properties as well as text runs, and rendered/cross-reference agreement; section numbering must not silently change the independent `PAGE` sequence; plain paragraph settings in direct formatting and inherited styles, including table cells; manual page starts and any explicitly authorised pagination properties; `PAGE` field instructions, placement and font; three-line table borders, note placement and effective 10 pt size across all table-note runs; applied text colours/fonts; quote styling; and core/app properties. Inspect all relevant sections, including first/even-page header variants.
 - Render the corrected copy and inspect every page for actual page starts, blank pages, heading alignment, page numbers, tables and figure labels. Do not claim a font was used merely because it was requested in code. Check that changed formatting did not alter substantive text, data, citations, fields, comments or revision markup.
 - If tools, rendering, fonts, editable figures or metadata provenance prevent verification/correction, disclose the specific limit. Complete independent checks and do not label the whole document compliant.
 

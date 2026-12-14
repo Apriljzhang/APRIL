@@ -82,8 +82,8 @@ The user's instruction and the target journal's current requirements override AP
 | Abstract | Determine from the target journal's current instructions; no fixed APRIL count |
 | Language | British English |
 | Citations and references | APA 7 |
-| Typeface and spacing | Times New Roman 12 pt, double-spaced |
-| Tables and figures | APA-compatible titles, captions, notes, and accessible visual design |
+| Typeface and spacing | Double-spaced Times New Roman, 12 pt except for 10 pt table notes |
+| Tables and figures | Three-line tables with notes directly below when needed. APA-compatible titles and captions, accessible visual design |
 
 ## Installation
 

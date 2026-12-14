@@ -21,9 +21,9 @@ Read `../references/core/manuscript-contract.md` and use only verified article d
 - If the target journal or limit is unknown, identify and verify the journal instructions when possible; otherwise ask the user or state the missing requirement before treating any word count as final.
 - If required content cannot fit the limit without weakening accuracy or reporting, explain the trade-off and ask how to proceed. Do not omit essential methods or findings simply to meet a count.
 
-## Article spine
+## Abstract content
 
-Background or problem → aim or research question → method → key results → implication or contribution. Use the journal's required order or headings when specified.
+Cover the aim or research question, method, key results and implication or contribution. Include enough context for the abstract to stand alone. Choose the opening independently of the Introduction. Follow any order or headings required by the journal.
 
 ## Rules
 

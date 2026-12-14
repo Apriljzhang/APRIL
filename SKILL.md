@@ -84,7 +84,7 @@ If the user is actually writing a proposal, thesis/dissertation chapter, literat
 
 ## Defaults
 
-The target journal's current author instructions and the user's requirements determine article and abstract length; APRIL has no fixed word-count default. If the target or limit is unknown, verify it or ask before treating a count as final. Other defaults are British English, APA 7, Times New Roman 12pt double-spaced, and APA-style table and figure titles and notes.
+The target journal's current author instructions and the user's requirements determine article and abstract length; APRIL has no fixed word-count default. If the target or limit is unknown, verify it or ask before treating a count as final. Other defaults are British English, APA 7 and double-spaced 12 pt Times New Roman. Follow the [house style](references/core/manuscript-house-style.md#presentation) for three-line tables with 10 pt notes directly below each table where needed.
 
 ## Scripts
 

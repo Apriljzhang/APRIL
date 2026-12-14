@@ -37,7 +37,7 @@ When the manuscript benefits from an explicit story spine, build one traceable p
 
 ### Introduction
 
-- Open with a concrete, evidenced phenomenon, contradiction, or practical/theoretical difficulty when one exists.
+- Use a concrete, evidenced phenomenon, contradiction or difficulty where it helps explain the study.
 - Convert it into an answerable scholarly question and show why the current literature cannot yet answer it adequately.
 - Use an evidence-based gap as part of the reasoning. Avoid a generic “X has been studied, but Y has been ignored” sentence when it does not reveal the underlying problem.
 - Preview the perspective, design, or comparison through which the study will resolve or refine the question.
@@ -84,7 +84,7 @@ Translate estimates into substantive meaning when the scale permits. Describe a 
 ### Conclusion and abstract
 
 - The conclusion should close the question opened in the Introduction and state the deeper answer now supported, without adding evidence.
-- The abstract should preserve the compact spine: phenomenon/problem → question/aim → design → principal empirical pattern → bounded implication or contribution.
+- The abstract should convey the question or aim, design, principal empirical pattern and bounded implication or contribution. Choose the opening to suit the abstract.
 
 ## Evidence-status labels
 

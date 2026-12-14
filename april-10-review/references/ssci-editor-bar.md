@@ -44,10 +44,10 @@ Default mode: **full reviewer report** (not quick triage).
 - Key variables + context/population; prefer under 20 words; avoid vague verbs
 
 ### Abstract
-- Complete story (gap → aim → method → findings → implication); match Results numbers; meet the target journal's current abstract word limit.
+- Check that the abstract stands alone and conveys the aim, method, findings and implication. Check all numbers against the Results and verify compliance with the journal’s current word limit and structure.
 
 ### Introduction
-- Problem → debate → gap → aims/RQs → contribution. Look for a roadmap only where needed or required.
+- Check that the debate and gap motivate the aims or RQs and that the contribution is clear. Allow flexibility in the opening. Look for a roadmap only where needed or required.
 
 ### Literature
 - Organised by debate/theme; not annotated bibliography

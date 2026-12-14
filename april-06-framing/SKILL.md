@@ -14,7 +14,7 @@ Read `../references/core/operating-contract.md` before acting. Introduction and 
 Read `../references/core/manuscript-contract.md` and draft only from verified article decisions and findings. Apply `../references/evidence/evidence-integrity.md` whenever framing depends on literature, data, or numerical results.
 
 ## Introduction
-1. Open with a declarative statement of the research problem or a concrete situation that shows its significance. Avoid opening questions, dictionary definitions and generic claims.
+1. Open at the level of the article’s central scholarly concern. Establish its significance before introducing an individual case, a narrow example or a procedural detail. The research problem can be developed wherever it best supports the argument. Avoid opening questions, dictionary definitions and generic claims.
 2. Give focused background that orients the reader to the conversation, not a mini literature review. Define key terms only if they are contested, central, or likely unfamiliar.
 3. Narrow from topic to debate, then identify the specific gap, inconsistency, limitation, or unresolved question in the literature with evidence.
 4. State why the gap matters: theoretical, empirical, methodological, and/or practical significance.
@@ -22,9 +22,9 @@ Read `../references/core/manuscript-contract.md` and draft only from verified ar
 6. Briefly indicate the research approach when readers need it to understand what this study does differently.
 7. State what resolving the gap would clarify. Include a roadmap only if the structure needs explaining or it is requested or required.
 
-Use the CARS moves to establish the field, identify the unresolved issue and position the study. Check that the gap explains why these questions follow. If the literature review develops the full rationale and presents the questions, orient the reader here without repeating the list. Explain how any opening example illustrates the central problem before moving on.
+Use the CARS moves to establish the field, identify the unresolved issue and position the study. Check that the gap explains why these questions follow. If the literature review develops the full rationale and presents the questions, orient the reader here without repeating the list.
 
-Optional narrative enhancement: when the user requests a puzzle-led or deeper empirical story, read `../references/rhetoric/empirical-storytelling.md`. An evidenced phenomenon or contradiction may replace a conventional problem opening, but APRIL must not invent a puzzle or treat that structure as compulsory.
+Optional narrative enhancement: when the user requests a puzzle-led or deeper empirical story, read `../references/rhetoric/empirical-storytelling.md`. Use only a phenomenon or contradiction supported by evidence. Its placement is flexible.
 
 ## Conclusion
 1. Revisit the paper's central question, claim, or problem and answer it with the fuller insight earned by the analysis; do not simply repeat the thesis verbatim.
@@ -48,7 +48,7 @@ Polish the ideation purpose into the Introduction using `references/purpose-in-i
 ## Article genre calibration
 Before drafting the Introduction or Conclusion, assume a journal article unless the user says otherwise. For non-article cases, check `../references/genres/academic-genres.md` only for light calibration.
 
-For journal articles, move promptly from the problem to the gap, purpose and contribution.
+For journal articles, make the connection between the gap, purpose and contribution clear.
 
 
 ---
