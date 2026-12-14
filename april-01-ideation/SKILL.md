@@ -1,11 +1,12 @@
 ---
 name: april-01-ideation
 description: >-
-  APRIL stage 01: active research ideation and decision-tree scoping — topics,
-  problems, purposes, research questions, hypotheses, constructs, feasibility,
-  contribution, and boundaries. Use when the user wants to be questioned or
-  challenged about a study idea, is unsure what to study, or needs a manuscript's
-  research logic sharpened before literature or methods work.
+  APRIL stage 01: research ideation, evidence-grounded gap identification,
+  assumption-challenging problematisation, and decision-tree scoping — topics,
+  purposes, research questions, hypotheses, constructs, feasibility, contribution,
+  and boundaries. Use when the user wants to find a research gap, question a
+  literature's assumptions, be challenged about a study idea, decide what to
+  study, or sharpen research logic before literature or methods work.
 ---
 
 # april-01-ideation
@@ -17,7 +18,9 @@ Read `../references/core/operating-contract.md` before acting. Produce only the 
 Use `../references/core/manuscript-contract.md` to distinguish verified facts, provisional recommendations, user decisions, and unresolved questions. Keep the record in the conversation unless the user requests a file or an authorised continuing workflow needs durable cross-stage state.
 
 ## Goal
-Move from vague interest to a workable agenda: topic → gap → RQs/hypotheses → scope.
+Move from vague interest to a workable agenda: topic → evidenced gap or consequential assumption challenge → RQs/hypotheses → scope.
+
+Choose the route that fits the contribution. An unresolved empirical question, replication need, or consequential contextual boundary can justify a study. When a theoretical premise limits the questions being asked, use Mode E to examine it. These routes can be combined; do not require every study to overturn a theory or present a new population alone as a theoretical contribution.
 
 When developing questions from existing data, distinguish what each source measures, what participants describe and what remains unobserved. Compare candidate questions against the available evidence before proposing a method. Treat a familiar construct from another project as a candidate only when the present problem warrants it.
 
@@ -64,13 +67,21 @@ Use when the user supplies a sufficiently complete brief or explicitly asks for 
 
 Use prompt patterns in `references/prompt-bank.md` for topic brainstorming, RQ wording, hypothesis templates, and scope boundaries.
 
+### E. Research gaps through problematisation
+
+Use when the user asks to find or strengthen a research gap, expose implicit assumptions, or develop an assumption-based contribution. For gap requests, first decide whether this route adds value; retain a conventional evidence-gap route when it better fits the purpose.
+
+Read [the problematisation guide](references/problematization.md) when taking this route. It adapts Alvesson and Sandberg (2011) into an evidence-led workflow: delimit the literature → articulate assumptions → assess their consequences → develop alternatives → consider the audience → stress-test the resulting question. Revisit earlier steps as evidence changes. Use it within Modes A–C rather than imposing another interview or a full literature review.
+
+Keep source passages, APRIL's inferred assumptions, proposed alternatives, and verified gaps distinct. Check whether later work already qualifies the premise or develops the proposed alternative. If the literature is unavailable, label the result as a candidate to investigate. A plausible or provocative idea is not proof of novelty.
+
 ## Research decision tree
 
 Use only the branches material to the user's request:
 
 1. **Article contract:** target genre, journal/audience, requested output, and scope.
 2. **Problem:** empirical or theoretical problem, affected population/context, and why it matters.
-3. **Scholarly position:** established knowledge, tension or uncertainty, evidence needed to substantiate the gap.
+3. **Scholarly position:** established knowledge, tension or uncertainty, evidence needed to substantiate the gap; for problematisation, the supported premise, its scope, and what changing it would enable us to ask.
 4. **Purpose and contribution:** intended descriptive, comparative, explanatory, evaluative, predictive, interpretive, methodological, or theoretical contribution.
 5. **Concepts and boundaries:** canonical terms, unit of analysis, population, setting, time, inclusions, exclusions, and distinctions that must not be collapsed.
 6. **Questions and hypotheses:** alignment among problem, purpose, RQs, hypothesis status, and answerable claim. Add a mechanism or condition only when theory, design, and feasible evidence justify it.
@@ -82,6 +93,7 @@ Optional narrative enhancement: when the user asks for a stronger research story
 ## Outputs
 - Topic statement (≤1 paragraph)
 - Gap statement (must be evidence-seeking, not rhetorical)
+- Assumption-to-question record or candidate comparison, when requested
 - RQ list (± hypotheses)
 - In/out scope note
 - Compact research-decision record or open-question list
@@ -107,6 +119,7 @@ When the study is empirical, read `../references/reporting/reporting-router.md` 
 
 ## Integrity
 Do not invent literatures to “prove” a gap. If evidence is missing, say so and route to literature search.
+An explicit request to find or verify a research gap includes the focused source checks necessary for that deliverable. Use supplied texts first, record the search boundary when searching, and apply `../references/evidence/evidence-integrity.md`. A comprehensive search, literature synthesis, or review section belongs to Stage 02 and requires that scope. A reference list or abstract alone cannot verify a tacit assumption in an unread paper.
 Do not treat vigorous questioning as permission to draft later manuscript sections, search the literature, design the study, or run analyses. Do not force terminology or decisions after the user rejects the recommendation; record the chosen alternative and its consequence.
 
 
