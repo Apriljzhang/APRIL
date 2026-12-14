@@ -20,7 +20,7 @@ Interpret findings against prior work without overclaiming.
 
 ## RQ-ordered organisation
 
-For a complete Discussion, follow the stated research questions in their original order. Use RQ-focused descriptive subsection headings with the house policy's hierarchical decimal numbering, for example 5.1 and 5.2 when Discussion is section 5. The numbers illustrate the actual outline position, not a requirement that Discussion always be section 5; the journal-adapted version follows its required numbering. With one RQ, or an article framed by aims rather than explicit RQs, use the actual question/aims and do not invent extra questions or equal-length subsections. This describes the full-section architecture, not permission to expand a request for one component.
+For a complete Discussion, follow the stated research questions in their original order. Use RQ-focused descriptive subsection headings following the [shared APA heading policy](../references/core/manuscript-house-style.md#heading-hierarchy), unnumbered by default. Apply an explicit task or journal exception when required. With one RQ, or an article framed by aims rather than explicit RQs, use the actual question/aims and do not invent extra questions or equal-length subsections. This describes the full-section architecture, not permission to expand a request for one component.
 
 Choose one concise orientation strategy: a brief synthesis of the key findings before the RQ subsections, **or** a short findings summary answering the relevant RQ at each subsection opening. Avoid duplicating a full overview and the same summaries in every subsection; retain only the empirical reminders needed for interpretation.
 

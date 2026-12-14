@@ -4,7 +4,7 @@ Read the [standing manuscript policy](../../references/core/manuscript-house-sty
 
 ## Headings and font
 
-APA has **five** heading levels, using only as many as the hierarchy needs. Do not impose a maximum of three or skip levels. Its baseline is title case, unnumbered headings, double spacing and no extra blank lines. April explicitly overrides the unnumbered default with hierarchical decimal numbering in her house-prepared manuscripts; journal adaptations may change this when required. [Official headings guidance](https://apastyle.apa.org/style-grammar-guidelines/paper-format/headings).
+APA has **five** heading levels, using only as many as the hierarchy needs. Do not impose a maximum of three or skip levels. Its baseline is title case, unnumbered headings, double spacing and no extra blank lines. April adopts this heading guidance as her default, replacing the previous decimal numbering and all-left heading overrides. [Official headings guidance](https://apastyle.apa.org/style-grammar-guidelines/paper-format/headings).
 
 | Level | APA baseline |
 |---|---|
@@ -16,7 +16,7 @@ APA has **five** heading levels, using only as many as the hierarchy needs. Do n
 
 Twelve-point Times New Roman is an accepted APA font. April uses 12 pt Times New Roman throughout the manuscript except for table notes. APA does not prescribe the tentative enlarged 16/14/12-point ladder. Within figure images APA recommends sans serif 8–14 pt; April instead requires Times New Roman. [Official font guidance](https://apastyle.apa.org/style-grammar-guidelines/paper-format/font).
 
-April's **all-left heading alignment** overrides centred Level 1. Levels 4/5 retain APA's run-in bold/bold-italic structure and 0.5-inch first-line indentation: paragraph alignment remains left, so these are compatible. Use visible formatting to distinguish headings. Under April’s plain paragraph default, semantic Word heading/outline levels and heading-linked multilevel numbering require her explicit request; APA’s visual heading hierarchy does not itself authorise these Word settings. Her latest manuscript choice is APA title case; preserve unrelated prose/global preferences. Her named Introduction also overrides APA's usual opening under the repeated paper title.
+Follow the [shared heading policy](../../references/core/manuscript-house-style.md#heading-hierarchy), including APA’s opening under the repeated paper title without an Introduction heading. APA permits semantic heading styles but does not require them; retain April’s plain-paragraph default unless she requests those settings. A journal or explicit task instruction can require a different presentation.
 
 ## Page and paragraph defaults
 
@@ -24,9 +24,9 @@ Apply April’s [plain paragraph settings rule](../../references/core/manuscript
 
 When no user/journal exception applies: use [1-inch margins](https://apastyle.apa.org/style-grammar-guidelines/paper-format/margins), [double spacing without added paragraph spacing](https://apastyle.apa.org/style-grammar-guidelines/paper-format/line-spacing), left-aligned ragged-right body text and 0.5-inch first-line paragraph indents. The abstract's first line is not indented; references use 0.5-inch hanging indents. [Paragraph-format guidance](https://apastyle.apa.org/style-grammar-guidelines/paper-format/paragraph-format).
 
-April's latest alignment rule applies to **all manuscript text**, including the title, author/byline block, affiliations/author information, all other front matter, captions/notes, references/appendix labels and every table cell. Use left paragraph alignment; only the top-right automatic page number is excepted. Do not centre the title/author block or silently retain centred/right-aligned numeric cells. Preserve meaningful first-line, quotation and hanging indents and numeric precision. For scientific figure labels, preserve essential graphical positioning and flag any alignment conflict rather than damage readability or scientific meaning.
+April’s left-alignment rule continues for non-heading text, including the front-matter title/author block, affiliations, captions/notes, reference entries, appendix labels/titles and table cells. The exceptions are centred APA Level 1 headings, the repeated paper title at the start of the main text, and the top-right page number. Keep the front-matter author block and table cells left-aligned. Preserve meaningful first-line, quotation and hanging indents and numeric precision. For scientific figure labels, preserve essential graphical positioning and flag any alignment conflict rather than damage readability or scientific meaning.
 
-APA's [page order](https://apastyle.apa.org/style-grammar-guidelines/paper-format/order-pages) places references before appendices and allows tables/figures embedded after first mention. April's grouped front matter, explicit page break before Introduction, six main sections, discussion-contained implications/limitations/contributions, sole top-right automatic page number and no other header/footer content remain her standing requirements. Do not add a professional running head against her instruction.
+APA's [page order](https://apastyle.apa.org/style-grammar-guidelines/paper-format/order-pages) places references before appendices and allows tables/figures embedded after first mention. April's grouped front matter, explicit page break before the main text, six main scholarly components, discussion-contained implications/limitations/contributions, sole top-right automatic page number and no other header/footer content remain her standing requirements. Do not add a professional running head against her instruction.
 
 ## Tables, figures and appendices
 
@@ -39,3 +39,11 @@ Each [appendix](https://apastyle.apa.org/style-grammar-guidelines/paper-format/a
 ## Reporting is a different layer
 
 [APA JARS](https://apastyle.apa.org/jars) concerns what research information is reported, not font sizes or heading design. Use the suite's [reporting router](../../references/reporting/reporting-router.md) for Quant, Qual, Mixed and applicable modules. Flag reporting omissions for the author; never invent methods/results or silently restructure substantive content during formatting.
+
+## Professional-paper baseline and source use
+
+The 2020 *Publication Manual* distinguishes professional manuscripts from student papers (§§2.1–2.3). Its professional baseline includes a running head and normally separates the title page, abstract and main text (§§2.8–2.9, 2.17–2.18). April's page-number-only header and grouped front matter are deliberate house overrides; do not describe them as universal APA compliance. The manual's typical abstract ceiling and APA-journal keyword guidance (§§2.9–2.10) are not a verified limit for another journal.
+
+APA's quotation threshold is 40 words: shorter quotations are inline with quotation marks; quotations of 40 or more words are indented blocks without enclosing quotation marks (§§8.26–8.27). This also applies to original participant quotations (§8.36). Italicising qualitative-data quotations is April's additional preference, not an APA requirement. Do not add participant quotations to the reference list or cite them as personal communications.
+
+For source-backed checks beyond page presentation, use [APA 7 publication and writing checks](apa7-publication-checks.md). Manual section numbers are stable locators; PDF page positions vary across the print scan and electronic copy. Verify layout-sensitive examples against their page images, and use current official journal instructions for submission-specific decisions.
