@@ -74,6 +74,14 @@ Use *de facto* for a role, rule or standard that exists in practice, especially 
 
 Illustrative wording only. “Teachers routinely referred to the sample essays to resolve disagreements over marks, so the essays became the de facto marking standard.”
 
+### solicit
+
+April prefers to use *solicit* more often in her academic prose. Confirmed 20261222.
+
+Use *solicit* when someone actively asks for feedback, views or suggestions. The verb describes the request and leaves open whether anyone responded.
+
+Illustrative wording only. “Before revising the rubric, the teachers solicited feedback from students on the clarity of the descriptors.”
+
 ## Expressions to avoid
 
 ### together
