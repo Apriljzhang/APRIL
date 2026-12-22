@@ -33,6 +33,8 @@ Build a credible, synthesised evidence base. Prefer the user’s local library a
 
 ## Relevance to the questions
 
+When a gap or synthesis depends on apparently conflicting findings, use [Do the studies disagree?](../references/core/research-decisions.md#do-the-studies-disagree) to establish what each study actually compared before describing a debate.
+
 - Give each subsection a job in the [argument](../references/core/manuscript-contract.md#argument-check). Start with its focal construct, explain its relevance to the study and introduce any organising framework before reviewing evidence by dimension. Keep adjacent concepts separate. Distinguish established dimensions from possible extensions suggested by the data.
 - For a broad literature, first signal the distribution of evidence across topics or perspectives. Then develop the studies that clarify the question, including enough context, method and outcome to evaluate the comparison. Explain how a task-specific example bears on the wider claim. Ground claims of neglect in the scope of the search.
 - Check that a reader can infer why each RQ matters from the unresolved issues. A gap may motivate several questions. Avoid turning every paragraph ending into an announcement of the next section.

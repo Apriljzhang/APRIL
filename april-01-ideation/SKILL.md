@@ -6,7 +6,8 @@ description: >-
   purposes, research questions, hypotheses, constructs, feasibility, contribution,
   and boundaries. Use when the user wants to find a research gap, question a
   literature's assumptions, be challenged about a study idea, decide what to
-  study, or sharpen research logic before literature or methods work.
+  study, decide whether to pursue or refocus a project, or sharpen research logic
+  before literature or methods work.
 ---
 
 # april-01-ideation
@@ -25,6 +26,8 @@ Choose the route that fits the contribution. An unresolved empirical question, r
 When developing questions from existing data, distinguish what each source measures, what participants describe and what remains unobserved. Compare candidate questions against the available evidence before proposing a method. Treat a familiar construct from another project as a candidate only when the present problem warrants it.
 
 If verified findings are already available, use the [argument check](../references/core/manuscript-contract.md#argument-check) to revisit the contribution. Explain what the findings change about the initial expectation. Preserve the original question and identify any proposed reframing or newly exploratory question for the author's decision.
+
+When comparing ideas or deciding whether to continue a project, read [Choosing the next piece of evidence](../references/core/research-decisions.md). Identify what each plausible answer would change and which uncertainty matters most. For a requested supervision update, explain what new evidence changed and which decision remains open.
 
 ## Modes
 

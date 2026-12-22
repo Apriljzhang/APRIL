@@ -2,7 +2,7 @@
 name: april-03-methodology
 description: >-
   APRIL stage 03: methodology expert — quantitative and qualitative design choice,
-  critique, stimulated recall interview protocols, validity threats, and diagrams (PRISMA, path/CLPM, multilevel, LPA,
+  critique, pilot planning, stimulated recall interview protocols, validity threats, and diagrams (PRISMA, path/CLPM, multilevel, LPA,
   CSDID/staggered-DiD, and network-analysis decision maps).
   Hands execution to april-04-analysis.
 ---
@@ -36,6 +36,8 @@ Decide **whether** the design fits the RQs. Critique weaknesses. Produce diagram
 7. Name the primary `april-04-analysis/methods/*.md` card to execute next. For a justified multi-method design, name each additional substantive card, the distinct RQ/estimand it serves, execution order, and integration point.
 
 Optional narrative enhancement: when the user asks for an explanatory story, read `../references/rhetoric/empirical-storytelling.md` and distinguish the phenomenon, directly examined mechanism, and tested condition or boundary. Do not add analyses merely to complete that narrative pattern.
+
+For pilot planning or a consequential feasibility or comparison decision, read [What is the smallest informative check?](../references/core/research-decisions.md#what-is-the-smallest-informative-check) and the comparison example where relevant. Specify which observations would lead to proceeding, revising the design or leaving the issue open. Keep proposed checks distinct from completed procedures.
 
 ## Writing Methods from study materials
 

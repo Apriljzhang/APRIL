@@ -53,6 +53,8 @@ Select, execute, diagnose, and report the requested defensible substantive analy
 
 ## Writing findings
 
+If an unexpected finding or a reversal across comparisons affects the claim, consult [Could the comparison change the conclusion?](../references/core/research-decisions.md#could-the-comparison-change-the-conclusion) and the decision history guidance that follows. Explain what each comparison answers. Flag additional work outside the authorised analysis as a proposal.
+
 - Organise the requested findings by question and substantive pattern. Lead with the answer, show the evidence and interpret what it means within the dataset. Integrate comparable findings from different analyses at that point. Distinguish genuine disagreement between sources from an error in coding or reporting. Resolve errors before drafting affected claims. Explain genuine discrepancies as far as the data allow and preserve the rest for Discussion.
 - Introduce each theme with its central claim. Explain how an extract supports it and where other cases qualify it. When a later question asks why a pattern occurred, identify which aspect each theme helps explain. Do not force every pattern to have a matching theme.
 - State what a rating measures, how close the estimates are and what the design permits. If correcting for multiple tests, verify the test family, raw and adjusted values and decision rule before interpreting contrasts. Report exploratory comparisons as such. A non-significant difference alone cannot establish equivalence.

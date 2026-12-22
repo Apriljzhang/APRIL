@@ -5,6 +5,7 @@ APRIL Commons is an internal reference layer, not a separately invoked skill. Lo
 | Family | Governs | Canonical resources |
 |---|---|---|
 | Core | Scope, precedence, continuity, stopping | `operating-contract.md`, `manuscript-contract.md`, `manuscript-house-style.md` |
+| Research decisions | Weighing ideas, resolving apparent disagreements, planning pilots and interpreting unexpected comparisons | [Choosing the next piece of evidence](research-decisions.md) |
 | Reporting | What study information must be disclosed | `../reporting/reporting-router.md` and applicable standards |
 | Evidence | Citation, quotation, data, and claim integrity | `../evidence/evidence-integrity.md`, `../evidence/pdf-quote-search.md` |
 | Methods | Selection of a defensible analytical family | `../methods/method-index.md`; detailed cards remain in Stage 04 |
