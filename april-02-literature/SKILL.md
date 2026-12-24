@@ -2,9 +2,9 @@
 name: april-02-literature
 description: >-
   APRIL stage 02: literature review and study-specific theoretical framework
-  development — search, triage, synthesis, citation integrity, Zotero library
-  search (PapersGPT/pz), and integrated local PDF quotation search with
-  physical-page pinning.
+  development — search, triage, synthesis, narrative progression, revision,
+  citation integrity, Zotero library search (PapersGPT/pz), and integrated
+  local PDF quotation search with physical-page pinning.
 ---
 
 # april-02-literature
@@ -25,7 +25,7 @@ Build a credible, synthesised evidence base. Prefer the user’s local library a
 3. **Triage** — living matrix: claim → source → quality/role (support, conflict, method).
 4. **Synthesise by debate/theme**, not paper-by-paper dumping. When developing the empirical research story, read `../references/rhetoric/empirical-storytelling.md` and show what earlier studies establish, where the evidence is limited, which explanations remain viable and what would help distinguish them. Do not manufacture a debate the sources do not support.
    - Build each substantive paragraph around a topic sentence that makes a clear, defensible claim. Use the remaining sentences to support, qualify, exemplify, or explain that claim with verified literature. The order may vary, but every sentence should have an identifiable relationship to the paragraph's controlling claim.
-   - Maintain cohesion within and between paragraphs: move from established knowledge to tension, interpretation, or implication; use explicit lexical or logical links; and make the final sentence prepare the next paragraph when the argument continues.
+   - Link each paragraph’s claim to the evidence or unresolved point that precedes it. Apply the [narrative progression check](#narrative-progression) when planning, drafting, reviewing or revising literature review prose.
    - Let paragraph length follow the complexity of the scholarly move. Audit conspicuous runs of similarly sized paragraphs, including narrow bands such as 85–115 words, but do not pad, fragment, or impose artificial variation. Revise structure only when variation improves argument, evidence integration, or readability.
 5. **Pin quotes** from local PDFs when page-accurate citation is needed. Read `../references/evidence/pdf-quote-search.md` before running APRIL's integrated locator.
 6. **Integrity gate** — no invented DOIs/pages; flag unverified items.
@@ -37,7 +37,20 @@ When a gap or synthesis depends on apparently conflicting findings, use [Do the 
 
 - Give each subsection a job in the [argument](../references/core/manuscript-contract.md#argument-check). Start with its focal construct, explain its relevance to the study and introduce any organising framework before reviewing evidence by dimension. Keep adjacent concepts separate. Distinguish established dimensions from possible extensions suggested by the data.
 - For a broad literature, first signal the distribution of evidence across topics or perspectives. Then develop the studies that clarify the question, including enough context, method and outcome to evaluate the comparison. Explain how a task-specific example bears on the wider claim. Ground claims of neglect in the scope of the search.
-- Check that a reader can infer why each RQ matters from the unresolved issues. A gap may motivate several questions. Avoid turning every paragraph ending into an announcement of the next section.
+
+## Narrative progression
+
+**Required for literature review prose.** Make the reasoning explicit and let the structure remain implicit. Readers should arrive at the next issue through the argument itself, without being told what the next subsection will discuss.
+
+1. **Plan around one central problem.** In working notes, identify what each subsection establishes, what remains unresolved and why that matters for the study. Let the unresolved issue motivate the next subsection. Where several strands run in parallel, show how each bears on the same problem and where they converge.
+2. **Embed the research gap in each substantive subsection.** Place the unresolved issue beside the evidence that exposes it. Specify what the cited studies can establish, what their comparison or evidence leaves open and why the distinction matters. A subsection may sharpen a shared gap. Avoid inventing a separate deficit for every topic, repeating “little is known” or saving all the gaps for the end.
+3. **Read across the boundary.** Read the closing sentences of one subsection alongside the opening of the next. Carry forward a specific distinction, consequence or example that needs further explanation. Preserve effective topic sentences and the author’s wording. If the connection is missing, revise the reasoning or order before adding transitional phrases. Avoid routine previews and formulaic closing sentences.
+4. **Read again with the headings hidden.** Can a reader explain why this issue arises here and what the next paragraph adds? If only a heading or a repeated keyword connects the passages, repair the weakest link and reread them. In a review-only task, identify the break and explain the missing inference.
+5. **Briefly synthesise the gaps immediately before the research questions.** In a few sentences, draw the unresolved issues into a single rationale for the study. Introduce no new gap here. A reader should be able to anticipate the substance of each question. Trace each question back to the evidence in the relevant subsections and check that each gap contributes to the study’s purpose. Several gaps may converge on one question, and one gap may motivate several questions.
+
+*Hypothetical example.* Two writers make identical revisions. One accepts a suggestion on trust. The other weighs it against the evidence in the draft. The revision record alone cannot tell us how either writer reached that decision. Their reasons for accepting the suggestion may reveal how they evaluated the advice.
+
+The limits of revision records motivate the shift from feedback uptake to evaluative judgement. Use the study’s own evidence to develop an equally specific connection.
 
 ## Citation decisions
 
